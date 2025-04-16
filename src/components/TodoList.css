@@ -1,0 +1,46 @@
+.todo-container{
+    width: 500px;
+    height: 300px;
+    border: none;
+    border-radius: 40px;
+    background-color: rgba(128, 128, 128, 0.526);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+
+}
+
+.todo-title{
+    font-size: 35px;
+    color: white;
+}
+
+input{
+    height: 35px;
+    border: 1px solid rgba(165, 42, 42, 0.114);
+    border-radius: 20px;
+    background-color: antiquewhite;
+    
+}
+
+
+.todo-button{
+    height: 35px;
+    border: 1px solid rgba(165, 42, 42, 0.114);
+    border-radius: 20px;
+    background-color: antiquewhite;
+    color: rgb(114, 112, 112);
+}
+
+.delete{
+    width: 80px;
+    height: 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: antiquewhite;
+    color: rgb(114, 112, 112);
+}
+
